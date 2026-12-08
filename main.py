@@ -11,7 +11,7 @@ import os
 ENTRY = (
     "SOCK is the first memecoin backed 1:1 by single socks recovered "
     "from laundromat dryers, so holders finally own the half of every "
-    "pair the machines kept."
+    "pair the machines swallowed."
 )
 
 
